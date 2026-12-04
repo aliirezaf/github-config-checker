@@ -1,0 +1,2 @@
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#Config
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&sni=t07.emfast.top#Config
