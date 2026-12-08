@@ -1,1 +1,1 @@
-trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?alpn=h2%2Chttp%2F1.1&fp=firefox&sni=v.bitfabric.cam#Config
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#Config
