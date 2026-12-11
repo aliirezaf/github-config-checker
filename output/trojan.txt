@@ -1,2 +1,2 @@
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?alpn=h2&fp=firefox&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#Config
-trojan://2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#Config
+trojan://UX82473651@still-goose.otter826.click:443?mux=1&allowInsecure=1&sni=still-goose.otter826.click#Config
+trojan://UX82473651@dear-cockatoo.otter826.click:443?mux=1&allowInsecure=1&sni=dear-cockatoo.otter826.click#Config
