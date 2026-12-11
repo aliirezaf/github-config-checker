@@ -1,2 +1,1 @@
-trojan://UX82473651@still-goose.otter826.click:443?mux=1&allowInsecure=1&sni=still-goose.otter826.click#Config
-trojan://UX82473651@dear-cockatoo.otter826.click:443?mux=1&allowInsecure=1&sni=dear-cockatoo.otter826.click#Config
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?mux=1&allowInsecure=1&sni=peaceful-lamprey.otter826.click#Config
