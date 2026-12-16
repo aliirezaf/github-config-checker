@@ -1,0 +1,2 @@
+trojan://6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8%3D@31.77.75.78.sslip.io:2087?fp=firefox&pbk=6hEIK6cajbg29_z59ZB6lSm5x_QEtptasuGliBqqHFM&security=reality&sid=01286c23cae74d&sni=31.77.75.78.sslip.io&spx=%2F98ed9109f3076c5&type=tcp#Config
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&allowInsecure=1#Config
