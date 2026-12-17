@@ -1,3 +1,1 @@
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#Config
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#Config
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#Config
