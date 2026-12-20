@@ -1,23 +1,23 @@
 {
   "sources_total": 4,
   "sources_succeeded": 3,
-  "unique_candidates_global": 13806,
-  "duplicates_across_sources": 328,
-  "duplicates_within_sources": 2963,
+  "unique_candidates_global": 13870,
+  "duplicates_across_sources": 369,
+  "duplicates_within_sources": 2861,
   "source_stats": {
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": {
-      "found": 9184,
-      "unique": 6288,
-      "duplicates_within_source": 2896
+      "found": 9111,
+      "unique": 6317,
+      "duplicates_within_source": 2794
     },
     "https://raw.githubusercontent.com/mohammadaz2/v2rayConfigsForYou/refs/heads/main/configs.txt": {
-      "found": 455,
-      "unique": 452,
+      "found": 459,
+      "unique": 456,
       "duplicates_within_source": 3
     },
     "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/refs/heads/main/server.txt": {
-      "found": 7458,
-      "unique": 7394,
+      "found": 7530,
+      "unique": 7466,
       "duplicates_within_source": 64
     }
   }
