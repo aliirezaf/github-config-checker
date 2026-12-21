@@ -1,2 +1,1 @@
-trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#Config
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&path=%2Ftrojan-cf&Host=proxy.csctvawtfagent.com#Config
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#Config
