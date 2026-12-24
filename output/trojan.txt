@@ -1,3 +1,4 @@
-trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#Config
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#%F0%9F%93%B672@oneclickvpnkeys
 trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#Config
 trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#Config
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&type=ws&sni=proxy.csctvawtfagent.com#Config
